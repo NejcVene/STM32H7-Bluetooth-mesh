@@ -1,5 +1,8 @@
 # Home automation system based on Bluetooth Mesh and STM32
 
+## NOTICE
+This branch will not receive any further updates, as it was created in order to host the original version of my BSc as it was presented. It is basically an acrhive.
+
 ## Table of Contents
 - [Overview](#Overview)
 - [Features](#Features)
