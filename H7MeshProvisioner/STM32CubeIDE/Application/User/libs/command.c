@@ -148,7 +148,7 @@ CMD_MeshCommand_t unprovisionNetworkDevice = {
  * Params (in order): node address, on/off
  */
 CMD_MeshCommand_t genericOnOffSetAck = {
-		.command = "ATCL %s 8202 %s 00",
+		.command = "ATCL %s 8203 %s 00",
 		.rxTimeout = CMD_MESH_RX_UACK,
 		.commandType = PRO_MSG_TYPE_UNACK,
 		.dataType = PRO_DATATYPE_STRING,
